@@ -16,7 +16,7 @@
 ### <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cGFvYnE4bnV0bDhuNTk0b3BoMG04bTRwbTNuc3JvNXVxdmN6cTN4ZSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/xUPGcfEAZhlZXCZrbi/giphy.gif" width="50"> A little about me...
 
 ```javascript
-const sufiyan = {
+const gray fox = {
   name: "gray fox",
   location: "Maharashtra, India",
   pronouns: ["he", "him"],
